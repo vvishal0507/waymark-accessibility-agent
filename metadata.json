@@ -1,0 +1,6 @@
+{
+  "name": "Waymark",
+  "description": "User-side autonomous web and PDF accessibility agent for blind and low-vision users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
